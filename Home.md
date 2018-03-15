@@ -17,13 +17,30 @@ This document is to be used by the CAST Delivery Specialist or onsite administra
 This document provides installation, deployment and usage instructions for the CAST SLA Plugin.  
 
 # Release History 
+### CastToJira CLI
 | Version  | Author | Description |
 | ----- | -------------------- | --------- |
-| 1.0.0 | Julian Award | Initial Version |
-| 1.2.0 | Nevin Kaplan | Enable plugin to work with AED |
-| 1.3.2 | Nevin Kaplan | Added ability to compare latest snapshot health factor with previous production snapshot values |
+| 1.0.0 | FME | Initial Version |
+| 1.5.4 | Nevin Kaplan | Compatible with CAST 7.3.6 |
 |  |  |  |
 
+### CastToJira Jenkins Plugin
+| Version  | Author | Description |
+| ----- | -------------------- | --------- |
+| 1.0.0 | FME | Initial Version |
+| 2.11.0 | Nevin Kaplan | Allowed for more than one application |
+|  |  |  |
+
+
 # Use Cases
-* Prevent the continuation of a Jenkins job when CAST Health factors do not meet specific criteria
-* Prevent the continuation of a Jenkins job when user specified CAST finding are created during the most recient snapshot.  
+Transfer the CAST Action Plan to Jira to allow easier access by the clients development team.    
+
+# Installation Instructions
+1. Download the [CastSLA.hpi](https://github.com/CAST-Extend/com.castsoftware.uc.castSLA/blob/master/target/CastSLA.hpi) file. 
+1. Login to Jenkins and go to the Manage Plugin screen (Manage Jenkins → Manager Plugins)
+1. Go to the Advanced tab - Upload Plugin section
+1. Click on the Choose File button and locate the CastSLA.hpi file downloaded in step 1
+1. Click the Upload button
+1. If requested, restart Jenkins
+
+# Usage 

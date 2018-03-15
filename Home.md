@@ -36,7 +36,7 @@ This document provides installation, deployment and usage instructions for the C
 Transfer the CAST Action Plan to Jira to allow easier access by the clients development team.    
 
 # Installation Instructions
-1. Download the [CastSLA.hpi](https://github.com/CAST-Extend/com.castsoftware.uc.castSLA/blob/master/Cast2Jira.zip) file. 
+1. Download the [Cast2Jira.hpi](https://github.com/CAST-Extend/com.castsoftware.uc.castSLA/blob/master/Cast2Jira.zip) file. 
 1. Explode the contents of the file
 1. Login to Jenkins and go to the Manage Plugin screen (Manage Jenkins → Manager Plugins)
 1. Go to the Advanced tab - Upload Plugin section

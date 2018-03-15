@@ -47,7 +47,6 @@ Transfer the CAST Action Plan to Jira to allow easier access by the clients deve
 1. Add the folder of the exploded zip file
 1. The tool will close issues when resolved according to CAST, or add a resolution.  
 > * To add a resolution check the "Don't close issue flag it as resolved when identified as fixed by CAST" checkbox.    
-# Usage 
 > * Fill in the Resolution textbox with a resolution that exists in the Jira system.  If it does not exist the plugin will NOT work properly. 
 
 # Usage 

@@ -14,7 +14,7 @@ When the issue is resolved and a new analysis run on the application the plugin 
 This document is to be used by the CAST Delivery Specialist or onsite administrator with a working knowledge of Jenkins. 
 
 ## Summary
-This document provides installation, deployment and usage instructions for the CAST SLA Plugin.  
+This document provides installation, deployment and usage instructions for the CAST to Jira Extension.  
 
 # Release History 
 ### CastToJira CLI
@@ -36,7 +36,7 @@ This document provides installation, deployment and usage instructions for the C
 Transfer the CAST Action Plan to Jira to allow easier access by the clients development team.    
 
 # Installation Instructions
-1. Download the [Cast2Jira.hpi](https://github.com/CAST-Extend/com.castsoftware.uc.castSLA/blob/master/Cast2Jira.zip) file. 
+1. Download the [Cast2Jira.zip](https://github.com/CAST-Extend/com.castsoftware.uc.cast2jira/blob/master/cast2jira.zip) file. 
 1. Explode the contents of the file
 1. Login to Jenkins and go to the Manage Plugin screen (Manage Jenkins → Manager Plugins)
 1. Go to the Advanced tab - Upload Plugin section

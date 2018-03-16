@@ -20,14 +20,14 @@ This document provides installation, deployment and usage instructions for the C
 ### CastToJira CLI
 | Version  | Author | Description |
 | ----- | -------------------- | --------- |
-| 1.0.0 | FME | Initial Version |
+| 1.0.0 | Fernando Merino | Initial Version |
 | 1.5.4 | Nevin Kaplan | Compatible with CAST 7.3.6 |
 |  |  |  |
 
 ### CastToJira Jenkins Plugin
 | Version  | Author | Description |
 | ----- | -------------------- | --------- |
-| 1.0.0 | FME | Initial Version |
+| 1.0.0 | Fernando Merino | Initial Version |
 | 2.11.0 | Nevin Kaplan | Allowed for more than one application |
 |  |  |  |
 

@@ -65,10 +65,6 @@ The application linkage section allows the user to configure one, or more applic
 
 ![](https://github.com/CAST-Extend/com.castsoftware.uc.cast2jira/blob/master/img/linkage.png)
 
-## Jira Issue Customization
-The information exported to Jira can be customized by modifying the CastToJiraFieldsMapping.template file, located in the export utility installation folder.  The template consists of two parts, CAST and Jira mappings.  
-The CAST mapping section contains a list of all the CAST fields that are exported, formatted as a name value pair, with the value being added to the Jira export.  The second part, Jira field mapping has two fields, Summary and Description. Using them the utility knows where to put the cast information.  
-
 ## Jenkins Global Configuration 
 
 The Jenkins plugin relies on the executable jar file to export all action plan items from CAST to Jira.  Jenkins needs to know the location of this jar file.   This is done using the "Manage Jenkins -> Configure System" page, "CAST Action Plan to Jira Setup" section.  
@@ -77,6 +73,9 @@ Normally when an issue is marked as resolved in CAST, the Cast2Jira utility will
 
 ![](https://github.com/CAST-Extend/com.castsoftware.uc.cast2jira/blob/master/img/global.png)
 
+## Jira Issue Customization
+The information exported to Jira can be customized by modifying the CastToJiraFieldsMapping.template file, located in the export utility installation folder.  The template consists of two parts, CAST and Jira mappings.  
+The CAST mapping section contains a list of all the CAST fields that are exported, formatted as a name value pair, with the value being added to the Jira export.  The second part, Jira field mapping has two fields, Summary and Description. Using them the utility knows where to put the cast information.  
 
 ![](https://github.com/CAST-Extend/com.castsoftware.uc.cast2jira/blob/master/img/custome.png)
 

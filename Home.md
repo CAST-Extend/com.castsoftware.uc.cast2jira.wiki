@@ -50,9 +50,15 @@ Transfer the CAST Action Plan to Jira to allow easier access by the clients deve
 > * Fill in the Resolution textbox with a resolution that exists in the Jira system.  If it does not exist the plugin will NOT work properly. 
 
 # Usage 
-The configuration for the plugin is broken down into three parts.  CAST Database Connection information, Jira Connection information and a mapping between the analyzed application and a Jira project.  
+The configuration for the plugin is broken down into three parts.  CAST Database Connection information, Jira Connection information and a mapping between the analyzed application and a Jira project.  The database section is used to configure the location of the CAST database.  This does not include the application schema, which are configured in the linkage section.   
 
 ![](https://github.com/CAST-Extend/com.castsoftware.uc.cast2jira/blob/master/img/database.png)
+
+Jira connection section allows for the plugin to be configured to access a specific Jira instance.  The user must have access to add, update and delete issue form Jira.  
+
+![](https://github.com/CAST-Extend/com.castsoftware.uc.cast2jira/blob/master/img/connection.png)
+
+The application linkage section allows the user to configure one, or more applications.  Containing four fields, each application can be configured to specific jira projects, use specific issue types, and attach a component name to the issue.  
 
 ![](https://github.com/CAST-Extend/com.castsoftware.uc.cast2jira/blob/master/img/linkage.png)
 

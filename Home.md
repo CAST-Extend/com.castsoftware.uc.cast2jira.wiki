@@ -50,13 +50,16 @@ Transfer the CAST Action Plan to Jira to allow easier access by the clients deve
 > * Fill in the Resolution textbox with a resolution that exists in the Jira system.  If it does not exist the plugin will NOT work properly. 
 
 # Usage 
+This extension has two components, an executable jar file and Jenkins plugin.  This means that the CAST Action plan items can be transferred as part of a Jenkins job or using a windows, or UNIX, scheduler. When running under Jenkins the plugin is accessing the executable jar file to export all data.  
+
+## Jenkins Configuration
 The configuration for the plugin is broken down into three parts.  CAST Database Connection information, Jira Connection information and a mapping between the analyzed application and a Jira project.  The database section is used to configure the location of the CAST database.  This does not include the application schema, which are configured in the linkage section.   
 
 ![](https://github.com/CAST-Extend/com.castsoftware.uc.cast2jira/blob/master/img/database.png)
 
 Jira connection section allows for the plugin to be configured to access a specific Jira instance.  The user must have access to add, update and delete issue form Jira.  
 
-![](https://github.com/CAST-Extend/com.castsoftware.uc.cast2jira/blob/master/img/connection.png)
+![](https://github.com/CAST-Extend/com.castsoftware.uc.cast2jira/blob/master/img/jira.png)
 
 The application linkage section allows the user to configure one, or more applications.  Containing four fields, each application can be configured to specific jira projects, use specific issue types, and attach a component name to the issue.  
 
@@ -68,3 +71,6 @@ The CAST mapping section contains a list of all the CAST fields that are exporte
 
 ![](https://github.com/CAST-Extend/com.castsoftware.uc.cast2jira/blob/master/img/custome.png)
 
+## Jenkins Global Configuration 
+
+## Executable Jar configuration

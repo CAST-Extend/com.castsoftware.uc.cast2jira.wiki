@@ -54,7 +54,7 @@ The configuration for the plugin is broken down into three parts.  CAST Database
 
 ![](https://github.com/CAST-Extend/com.castsoftware.uc.cast2jira/blob/master/img/database.png)
 
-![](https://github.com/CAST-Extend/com.castsoftware.uc.cast2jira/blob/master/img/map.png)
+![](https://github.com/CAST-Extend/com.castsoftware.uc.cast2jira/blob/master/img/linkage.png)
 
 ## Jira Issue Customization
 The information exported to Jira can be customized by modifying the CastToJiraFieldsMapping.template file, located in the export utility installation folder.  The template consists of two parts, CAST and Jira mappings.  

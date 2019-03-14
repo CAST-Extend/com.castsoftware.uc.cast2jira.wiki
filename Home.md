@@ -21,8 +21,9 @@ This document provides installation, deployment and usage instructions for the C
 | Version  | Author | Description |
 | ----- | -------------------- | --------- |
 | 1.0.0 | Fernando Merino | Initial Version |
-| 1.5.4 | Nevin Kaplan | Compatible with CAST 7.3.6 and Up |
-|  |  |  |
+| 1.5.4 | Nevin Kaplan | Compatible with CAST between versions 7.3.6 and 8.2 |
+| 1.6.0 | Nevin Kaplan | Made compatible with CAST v8.3 |
+
 
 ### CastToJira Jenkins Plugin
 | Version  | Author | Description |
